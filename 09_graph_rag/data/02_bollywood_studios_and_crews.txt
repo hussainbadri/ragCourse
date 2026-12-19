@@ -1,0 +1,19 @@
+BOLLYWOOD KNOWLEDGE GRAPH DEMO — STUDIOS, PRODUCERS AND CREATIVE TEAMS
+Dataset note: This file is a teaching corpus. It emphasizes cross-movie connections among production companies, filmmakers, composers, writers and performers. Credits are simplified for classroom knowledge-graph exercises.
+
+PRODUCTION COMPANIES
+Yash Raj Films is an Indian film production and distribution company founded by Yash Chopra. Yash Chopra directed and produced many Hindi films. Aditya Chopra is a filmmaker associated with Yash Raj Films and directed Dilwale Dulhania Le Jayenge. Yash Raj Films produced Dilwale Dulhania Le Jayenge. Yash Raj Films also produced films such as Veer-Zaara and Sultan. Shah Rukh Khan starred in Dilwale Dulhania Le Jayenge and Veer-Zaara. Rani Mukerji starred in several Yash Raj Films productions.
+
+Excel Entertainment was founded by Farhan Akhtar and Ritesh Sidhwani. Farhan Akhtar is a filmmaker, actor, producer and singer. Ritesh Sidhwani is a film producer. Excel Entertainment produced Dil Chahta Hai, Don, Zindagi Na Milegi Dobara, and Gully Boy. Farhan Akhtar directed Dil Chahta Hai and Don. Zoya Akhtar directed Zindagi Na Milegi Dobara and Gully Boy. Farhan Akhtar acted in and wrote Dil Chahta Hai. Hrithik Roshan, Farhan Akhtar and Abhay Deol acted in Zindagi Na Milegi Dobara. Ranveer Singh and Alia Bhatt acted in Gully Boy. Shankar-Ehsaan-Loy composed music for Dil Chahta Hai. Shankar-Ehsaan-Loy also composed music for Zindagi Na Milegi Dobara.
+
+Aamir Khan Productions was founded by Aamir Khan. The company produced Lagaan, Taare Zameen Par, and Dangal. Aamir Khan acted in Lagaan and Dangal. Ashutosh Gowariker directed Lagaan. Nitesh Tiwari directed Dangal. Shankar Mahadevan, Ehsaan Noorani and Loy Mendonsa form the music trio Shankar-Ehsaan-Loy. The trio composed music for several Hindi films, including Dil Chahta Hai and Zindagi Na Milegi Dobara.
+
+Vinod Chopra Films is associated with producer Vidhu Vinod Chopra. Vidhu Vinod Chopra produced 3 Idiots. Rajkumar Hirani directed 3 Idiots. Aamir Khan, R. Madhavan, Sharman Joshi and Kareena Kapoor Khan acted in 3 Idiots. Shantanu Moitra composed the music for 3 Idiots. Swanand Kirkire wrote lyrics for songs in 3 Idiots. Vidhu Vinod Chopra and Rajkumar Hirani have collaborated on multiple films.
+
+Vishesh Films is associated with producers Mukesh Bhatt and Mahesh Bhatt. Vishesh Films produced Aashiqui 2. Mohit Suri directed Aashiqui 2. Aditya Roy Kapur and Shraddha Kapoor acted in Aashiqui 2. Mithoon, Ankit Tiwari and Jeet Gannguli composed music for Aashiqui 2.
+
+CREATIVE COLLABORATIONS
+Javed Akhtar wrote lyrics for Lagaan and Zindagi Na Milegi Dobara. A. R. Rahman composed the music for Lagaan. Shankar-Ehsaan-Loy composed the music for Dil Chahta Hai and Zindagi Na Milegi Dobara. Shantanu Moitra composed the music for 3 Idiots. Pritam composed the music for Dangal. Mithoon composed music for Aashiqui 2. Arijit Singh performed songs in Aashiqui 2 and is known for playback singing in Hindi cinema. Udit Narayan performed songs in Lagaan and Dilwale Dulhania Le Jayenge. Lata Mangeshkar performed songs in Dilwale Dulhania Le Jayenge.
+
+CROSS-DOCUMENT RELATIONSHIP IDEAS
+A person can have multiple professions, such as actor, director, producer, singer, composer or lyricist. A production company can produce multiple movies. A director can direct multiple movies. A composer can compose soundtracks for multiple movies. A singer can perform songs in multiple movies. A lyricist can write songs for multiple movies. Actors and directors can collaborate across different production companies. These links make it possible to ask multi-hop questions across the corpus.

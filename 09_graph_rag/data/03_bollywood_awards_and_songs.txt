@@ -1,0 +1,26 @@
+BOLLYWOOD KNOWLEDGE GRAPH DEMO — AWARDS, SONGS AND PERFORMERS
+Dataset note: This is an illustrative, relationship-rich classroom corpus. It intentionally repeats entities and film credits from the other sample files so the graph extractor can connect the same people, films and organizations across documents. Award categories and years are included as teaching examples; verify details independently before using them as factual reference data.
+
+FILMFARE AND NATIONAL RECOGNITION
+Dilwale Dulhania Le Jayenge won the Filmfare Award for Best Film in 1996. Aditya Chopra won the Filmfare Award for Best Director for Dilwale Dulhania Le Jayenge in 1996. Shah Rukh Khan and Kajol starred in the film. Jatin-Lalit composed its music, Anand Bakshi wrote its lyrics, and Udit Narayan and Lata Mangeshkar performed songs.
+
+3 Idiots won the Filmfare Award for Best Film in 2010. Rajkumar Hirani won the Filmfare Award for Best Director for 3 Idiots in 2010. Aamir Khan received the Filmfare Award for Best Actor for 3 Idiots in 2010. Shantanu Moitra composed the soundtrack and Swanand Kirkire wrote lyrics.
+
+Lagaan won the National Film Award for Best Popular Film Providing Wholesome Entertainment. Lagaan received an Academy Award nomination for Best Foreign Language Film at the 74th Academy Awards. Ashutosh Gowariker directed Lagaan. Aamir Khan produced and acted in Lagaan. A. R. Rahman composed the music and Javed Akhtar wrote the lyrics.
+
+Zindagi Na Milegi Dobara won the Filmfare Award for Best Film in 2012. Zoya Akhtar won the Filmfare Award for Best Director for the film in 2012. Excel Entertainment produced the film. Farhan Akhtar and Ritesh Sidhwani were its producers. Shankar-Ehsaan-Loy composed its music and Javed Akhtar wrote the lyrics.
+
+Dangal won the Filmfare Award for Best Film in 2017. Nitesh Tiwari won the Filmfare Award for Best Director for Dangal in 2017. Aamir Khan won the Filmfare Award for Best Actor for Dangal in 2017. Aamir Khan Productions produced the film. Pritam composed the music and Amitabh Bhattacharya wrote the lyrics.
+
+Aashiqui 2 featured the song Tum Hi Ho, performed by Arijit Singh. Mithoon composed Tum Hi Ho and wrote its lyrics. Arijit Singh received the Filmfare Award for Best Male Playback Singer for Tum Hi Ho in 2014. Mohit Suri directed Aashiqui 2. Mukesh Bhatt produced the film. Aditya Roy Kapur and Shraddha Kapoor acted in it.
+
+SONG AND CREDIT RELATIONSHIPS
+A song belongs to a movie soundtrack. A singer performs a song. A composer composes a song or soundtrack. A lyricist writes a song's lyrics. A movie has a soundtrack. A film award recognizes a movie or an individual's contribution to a movie. A production company produces a movie. A director directs a movie. An actor portrays a character in a movie.
+
+MULTI-HOP QUESTION IDEAS
+Which production company produced a movie directed by Zoya Akhtar?
+Which lyricist collaborated with a composer on a movie featuring Aamir Khan?
+Which singer performed a song composed by Mithoon in Aashiqui 2?
+Which filmmaker directed a movie produced by Aamir Khan Productions?
+Which actors worked in movies produced by Excel Entertainment?
+Which artists have credits in more than one movie represented in these files?
